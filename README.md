@@ -1,5 +1,7 @@
 # finamt
 
+> This repository has moved to https://github.com/spaceoctahedron/finamt (folder finamt-ui).
+
 <img src="https://raw.githubusercontent.com/spaceoctahedron/finamt/main/.github/images/finamt-wordmark.svg" width="50%" alt="finamt"/>
 
 <div>
